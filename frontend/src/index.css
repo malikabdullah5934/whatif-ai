@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    background-color: #F7F8FA;
+    color: #111827;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply rounded-xl border border-slate-200 bg-white shadow-card transition-all duration-200;
+  }
+
+  .glass-card-interactive {
+    @apply glass-card hover:border-teal-600/40 hover:shadow-card-hover;
+  }
+}
+
+/* Subtle executive light scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
